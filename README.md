@@ -22,7 +22,7 @@ Einfache Konsolenanwendung in Java zur Verwaltung von Mitarbeitern und deren Arb
 
 1. Repo klonen:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/przemyslaw-rychlicki/sportless-timetracker.git
    ```
 2. In **IntelliJ IDEA** öffnen und den **SQLite-JDBC-Treiber** einbinden (falls nicht automatisch geladen).
 3. `src/main/Main.java` ausführen – die Datei `sportless_timetracker.db` wird beim ersten Start automatisch angelegt.
